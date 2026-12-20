@@ -1,0 +1,4 @@
+date,sku,units,promotion,last_value,moving_average
+2026-01-15,SKU-A,24,0,23.0,20.0
+2026-01-17,SKU-A,26,0,,
+2026-01-18,SKU-A,27,0,26.0,

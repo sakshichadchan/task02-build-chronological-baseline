@@ -1,0 +1,2 @@
+plain Python: last value MAE 4.4000; moving average MAE 3.7607
+notebook:     last value MAE 4.4000; moving average MAE 3.7607

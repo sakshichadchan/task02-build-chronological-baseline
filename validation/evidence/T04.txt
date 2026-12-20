@@ -1,0 +1,2 @@
+input: SYNTHETIC_empty.csv
+result: stopped: input file is empty

@@ -1,0 +1,2 @@
+input: SYNTHETIC_negative_units.csv
+result: stopped: units must be a whole number of 0 or more (file row 6)

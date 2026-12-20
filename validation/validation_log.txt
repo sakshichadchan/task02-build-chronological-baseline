@@ -1,0 +1,38 @@
+VALIDATION LOG (test files are synthetic)
+
+T01 Normal input: PASS
+  expected: training 120 rows to 2026-02-09; holdout 40 rows from 2026-02-10; 40 scored; SKU-01 on 2026-02-10: last value 32.00, moving average 31.00
+  observed: training 120 rows to 2026-02-09; holdout 40 rows from 2026-02-10; 40 scored; SKU-01 on 2026-02-10: last value 32.00, moving average 31.00
+  evidence: validation/evidence/T01.csv
+
+T02 Missing or empty input: PASS
+  expected: units still blank on 2026-01-08; no moving average on 2026-01-15; 3 of 4 rows scored
+  observed: units still blank on 2026-01-08; no moving average on 2026-01-15; 3 of 4 rows scored
+  evidence: validation/evidence/T02.csv
+
+T03 Constraint violation: PASS
+  expected: stopped: units must be a whole number of 0 or more (file row 6)
+  observed: stopped: units must be a whole number of 0 or more (file row 6)
+  evidence: validation/evidence/T03.txt
+
+T04 Completely empty file: PASS
+  expected: stopped: input file is empty
+  observed: stopped: input file is empty
+  evidence: validation/evidence/T04.txt
+
+T05 Missing calendar day: PASS
+  expected: no last value on 2026-01-17; no moving average on 2026-01-17, 2026-01-18; 1 of 3 rows scored
+  observed: no last value on 2026-01-17; no moving average on 2026-01-17, 2026-01-18; 1 of 3 rows scored
+  evidence: validation/evidence/T05.csv
+
+T06 No future values used: PASS
+  expected: 15 checks; 0 forecasts changed
+  observed: 15 checks; 0 forecasts changed
+  evidence: validation/evidence/T06.txt
+
+T07 Independent recalculation: PASS
+  expected: last value MAE 4.4000; moving average MAE 3.7607
+  observed: last value MAE 4.4000; moving average MAE 3.7607
+  evidence: validation/evidence/T07.txt
+
+7 of 7 cases passed

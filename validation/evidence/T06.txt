@@ -1,0 +1,15 @@
+next-day | units from 2026-02-10 onward set to 999 | unchanged
+next-day | units from 2026-02-11 onward set to 999 | unchanged
+next-day | units from 2026-02-12 onward set to 999 | unchanged
+next-day | units from 2026-02-13 onward set to 999 | unchanged
+next-day | units from 2026-02-14 onward set to 999 | unchanged
+next-day | units from 2026-02-15 onward set to 999 | unchanged
+next-day | units from 2026-02-16 onward set to 999 | unchanged
+next-day | units from 2026-02-17 onward set to 999 | unchanged
+next-day | units from 2026-02-18 onward set to 999 | unchanged
+next-day | units from 2026-02-19 onward set to 999 | unchanged
+next-day | units from 2026-02-20 onward set to 999 | unchanged
+next-day | units from 2026-02-21 onward set to 999 | unchanged
+next-day | units from 2026-02-22 onward set to 999 | unchanged
+next-day | units from 2026-02-23 onward set to 999 | unchanged
+frozen   | all holdout units set to 999 | unchanged
